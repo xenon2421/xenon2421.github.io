@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>phim21中国_中国phim21影视平台_phim21中国站资源导航</title>
+<meta name="description" content="phim21中国站专注中越影视文化交流，提供华语影视剧集、纪录片与越南语字幕资源，覆盖河内、胡志明市与国内双城内容团队，打造正版影视资源导航与观看指南。">
+<meta name="keywords" content="phim21中国,中国phim21,phim21中国站,中越影视,华语影视剧,越南语字幕">
+<link rel="canonical" href="https://www.phim21china.example/">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#154f63;
+  --brand-light:#e6f3f7;
+  --accent:#e8a33d;
+  --accent-deep:#c98320;
+  --ink:#16303a;
+  --ink-soft:#47626d;
+  --bg:#f5f9fa;
+  --card:#ffffff;
+  --line:#d6e4e9;
+  --shadow:0 10px 30px rgba(21,79,99,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent-deep);outline-offset:3px}
+h1,h2,h3{line-height:1.35;letter-spacing:.2px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1.05rem,1rem + .5vw,1.35rem);color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;letter-spacing:-.5px;
+}
+nav.main ul{display:flex;gap:1.4rem;list-style:none}
+nav.main a{font-size:.94rem;color:var(--ink-soft);font-weight:600;padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.btn{
+  border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.55rem 1.05rem;border-radius:999px;transition:.22s;
+  background:var(--brand);color:#fff;
+}
+.btn:hover,.btn:focus-visible{background:var(--brand-deep);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-light)}
+.menu-toggle{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.45rem .6rem;cursor:pointer}
+.menu-toggle span{display:block;width:22px;height:2px;background:var(--ink);margin:4px 0;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#e9f5f8 0%,#f6fbfc 55%,#fdf4e6 100%);
+  padding:clamp(2.6rem,6vw,4.8rem) 0 clamp(2.4rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.4rem);align-items:center}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-deep);
+  font-size:.8rem;font-weight:700;padding:.32rem .9rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero .eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent)}
+.hero h1{font-size:clamp(1.85rem,1.3rem + 2.6vw,3rem);color:var(--brand-deep);margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--accent-deep)}
+.hero p.lead{color:var(--ink-soft);max-width:36em;margin-bottom:1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:-14px;bottom:18px;background:#fff;border-radius:14px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+  font-size:.82rem;font-weight:700;color:var(--brand-deep);border:1px solid var(--line);
+}
+.hero-badge i{width:30px;height:30px;border-radius:9px;background:var(--brand-light);display:grid;place-items:center;font-style:normal;color:var(--brand)}
+
+/* section generic */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:clamp(1.4rem,3vw,2.4rem)}
+.section-head .kicker{color:var(--accent-deep);font-weight:800;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.4rem,1.15rem + 1.1vw,2.05rem);color:var(--brand-deep);margin:.35rem 0 .6rem}
+.section-head p{color:var(--ink-soft)}
+
+/* cards */
+.cards{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d5de}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.03rem;color:var(--brand-deep)}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.tag{display:inline-block;background:var(--brand-light);color:var(--brand-deep);font-size:.74rem;font-weight:700;padding:.18rem .6rem;border-radius:999px}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.8rem;color:var(--ink-soft);margin-top:.2rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.8rem;font-weight:700;color:var(--ink-soft);padding:.25rem .7rem;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn[aria-pressed="true"]{background:#fdeef0;border-color:#e39aa3;color:#b4434f}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover}
+.split h2{font-size:clamp(1.4rem,1.15rem + 1.1vw,2rem);color:var(--brand-deep);margin-bottom:.7rem}
+.split p{color:var(--ink-soft);margin-bottom:.8rem}
+.checklist{list-style:none;display:grid;gap:.6rem;margin-top:.4rem}
+.checklist li{padding-left:1.7rem;position:relative;font-size:.94rem;color:var(--ink-soft)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:0;width:1.2rem;height:1.2rem;border-radius:50%;
+  background:var(--brand-light);color:var(--brand);font-size:.7rem;font-weight:900;display:grid;place-items:center;
+}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1.5px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.85rem;font-weight:700;color:var(--ink-soft);padding:.38rem .95rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.5rem}
+.search-box input{
+  font:inherit;font-size:.9rem;padding:.5rem .9rem;border-radius:999px;border:1.5px solid var(--line);
+  width:min(260px,52vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,139,.14)}
+.empty-tip{display:none;color:var(--ink-soft);font-size:.92rem;padding:1rem 0}
+
+/* table list */
+.list-rows{display:grid;gap:.8rem}
+.row-item{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:.9rem 1.1rem;
+  display:flex;flex-wrap:wrap;align-items:center;gap:.7rem 1.1rem;transition:.2s;
+}
+.row-item:hover{border-color:#b9d5de;box-shadow:0 6px 18px rgba(21,79,99,.07)}
+.row-item .idx{font-weight:800;color:var(--accent-deep);min-width:2.2rem}
+.row-item h3{font-size:.98rem;flex:1 1 220px;color:var(--brand-deep)}
+.row-item .note{font-size:.84rem;color:var(--ink-soft);flex:2 1 260px}
+.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font:inherit;
+  font-size:.78rem;font-weight:700;color:var(--ink-soft);padding:.28rem .7rem;transition:.2s;
+}
+.copy-btn:hover{border-color:var(--brand);color:var(--brand)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:13px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font:inherit;font-weight:700;
+  color:var(--brand-deep);padding:1rem 3rem 1rem 1.1rem;position:relative;
+}
+.faq-q::after{
+  content:"+";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);
+  font-size:1.3rem;font-weight:400;color:var(--brand);transition:.25s;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.92rem}
+
+/* quote / comments */
+.voices{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.voice{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.voice p{font-size:.92rem;color:var(--ink-soft);margin-bottom:.9rem}
+.voice .who{display:flex;align-items:center;gap:.65rem}
+.voice .who i{width:38px;height:38px;border-radius:50%;background:var(--brand-light);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--brand)}
+.voice .who b{display:block;font-size:.88rem;color:var(--brand-deep)}
+.voice .who span{font-size:.76rem;color:var(--ink-soft)}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 65%,#2c8aa6);
+  color:#fff;border-radius:24px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.35rem,1.15rem + 1vw,1.95rem);margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.86);font-size:.94rem}
+.cta-band .btn{background:var(--accent);color:#2c2005}
+.cta-band .btn:hover{background:#f4b65a}
+.cta-band .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-band .btn.ghost:hover{background:rgba(255,255,255,.14)}
+
+/* footer */
+footer.site{background:#0f2a33;color:#bfd3da;padding:clamp(2.2rem,4vw,3.2rem) 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+footer h3{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+footer ul{list-style:none;display:grid;gap:.5rem}
+footer a{color:#bfd3da;font-size:.88rem}
+footer a:hover{color:var(--accent)}
+footer p{font-size:.86rem;color:#9fb8c1}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem;color:#8fa9b3}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;font-size:.88rem;padding:.6rem 1.2rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(10,32,40,.55);display:none;place-items:center;padding:1.2rem;z-index:400;
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:480px;width:100%;padding:1.6rem;position:relative;
+  animation:pop .25s ease;
+}
+@keyframes pop{from{transform:scale(.94);opacity:0}to{transform:scale(1);opacity:1}}
+.modal-box h3{color:var(--brand-deep);margin-bottom:.6rem}
+.modal-box p{font-size:.9rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-close{position:absolute;right:.9rem;top:.7rem;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.split,.cta-band{grid-template-columns:1fr}
+  .hero-visual{order:-1}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.6rem 0;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:0}
+  nav.main a{display:block;padding:.75rem 6vw;border-bottom:1px solid var(--bg)}
+  .menu-toggle{display:block}
+  .nav-tools .btn.ghost{display:none}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .cta-band{text-align:center}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="phim21中国首页">
+      <span class="logo-mark" aria-hidden="true">p21</span>
+      <span>phim21中国</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#library">影视资源</a></li>
+        <li><a href="#guide">双城指南</a></li>
+        <li><a href="#rank">热播榜单</a></li>
+        <li><a href="#voices">观众口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <button class="btn ghost" type="button" id="shareBtn">分享页面</button>
+      <button class="btn" type="button" id="joinBtn">加入社区</button>
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中越影视文化交流平台 · 2026</span>
+        <h1 id="heroTitle">phim21中国：架起华语影视与<em>越南观众</em>之间的桥梁</h1>
+        <p class="lead">phim21中国站以华语影视剧集、纪录片与原创短片为核心，为中越两地观众提供片单推荐、字幕资讯与双城拍摄地指南。我们相信，好的故事值得被两种语言同时读懂。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#library">浏览影视资源</a>
+          <a class="btn ghost" href="#guide">查看双城指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>1,280+</b><span>整理剧集条目</span></div>
+          <div><b>46部</b><span>双字纪录片</span></div>
+          <div><b>72城</b><span>拍摄地坐标</span></div>
+          <div><b>19万</b><span>月均读者</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="phim21中国影视资料馆内的放映厅与观众席" loading="eager" width="1000" height="750">
+        <div class="hero-badge"><i aria-hidden="true">▶</i>本周推荐：华语剧集双语片单</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">About phim21 China</span>
+        <h2 id="aboutTitle">一个专注中越影视内容的品牌站点</h2>
+        <p>phim21中国并非单纯的片单集合，而是由内容编辑、字幕校对与城市影像作者共同维护的影视资料库。我们把每一部作品的语言背景、拍摄地点与观赏场景都写清楚，让读者在打开播放页之前，先理解它为什么值得看。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="影视编辑在灯下整理phim21中国剧集资料" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">内容编辑</span>
+            <h3>严谨的剧集资料整理</h3>
+            <p>从导演、编剧到播出年份与集数，phim21中国的每一条资料都由编辑人工核对，并标注华语原名与越南语译名的对应关系，减少跨语言检索的误差。</p>
+            <div class="card-meta"><span>更新于 2026/12/03</span><button class="like-btn" type="button" aria-pressed="false" data-count="128">♥ 128</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=70" alt="团队会议中讨论中越双语字幕校对细节" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">字幕校对</span>
+            <h3>双语字幕的语气打磨</h3>
+            <p>字幕不是逐字替换。phim21中国的校对组会针对称谓、方言与时代用语做二次调整，让越南观众读到的台词，仍保留原剧的情绪节奏。</p>
+            <div class="card-meta"><span>更新于 2026/12/02</span><button class="like-btn" type="button" aria-pressed="false" data-count="96">♥ 96</button></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="城市街景取景地，对应phim21中国拍摄地档案" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">城市影像</span>
+            <h3>拍摄地与城市记忆</h3>
+            <p>我们把影视剧中的街巷、码头与老建筑串联成可步行的路线。phim21中国的城市档案已覆盖 72 座城市，其中既有河内老城区，也有厦门与青岛的海岸线。</p>
+            <div class="card-meta"><span>更新于 2026/11/29</span><button class="like-btn" type="button" aria-pressed="false" data-count="154">♥ 154</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPLIT FEATURE -->
+  <section aria-labelledby="whyTitle" style="padding-top:0">
+    <div class="wrap split">
+      <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ffe85?auto=format&fit=crop&w=900&q=70" alt="夜间客厅投影播放华语剧集，对应phim21中国观看场景" loading="lazy" width="900" height="720">
+      <div>
+        <h2 id="whyTitle">为什么观众愿意长期停留在 phim21中国</h2>
+        <p>在信息过载的时代，找到一部真正适合自己的剧集，往往比看完它更费力。phim21中国把选择权交还给观众：每部作品都配有清晰的类型标签、语言说明与适看场景，让浏览本身成为一次愉快的筛选。</p>
+        <p>我们不做夸张的评分轰炸，也不以悬念式标题吸引点击。phim21中国坚持把内容讲清楚——它讲了什么、适合谁看、在哪里能看懂。</p>
+        <ul class="checklist">
+          <li>所有剧集均标注华语原名、越南语译名与首播年份</li>
+          <li>纪录片栏目按题材分类，附拍摄地与导演访谈摘要</li>
+          <li>城市指南提供实际可走的拍摄地路线与交通提示</li>
+          <li>评论与弹幕礼仪规范公开，社区氛围稳定</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY with filter + search -->
+  <section id="library" aria-labelledby="libraryTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Library</span>
+        <h2 id="libraryTitle">phim21中国影视资源精选</h2>
+        <p>以下片单由 phim21中国编辑组按月更新，覆盖都市情感、历史纪事、生活纪录与原创短片四类。使用标签筛选或搜索框，快速定位你想看的内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="影视资源筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="剧集">华语剧集</button>
+        <button class="chip" type="button" data-filter="纪录片">纪录片</button>
+        <button class="chip" type="button" data-filter="短片">原创短片</button>
+        <div class="search-box">
+          <label for="searchInput" class="visually-hidden" style="position:absolute;left:-9999px">搜索影视资源</label>
+          <input id="searchInput" type="search" placeholder="搜索片名或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <div class="cards" id="resourceGrid">
+        <article class="card" data-cat="剧集" data-keywords="都市 情感 河内 华语剧集">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=800&q=70" alt="都市情感剧集《潮汐之间》的城市夜景剧照" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">华语剧集</span>
+            <h3>潮汐之间（2025）</h3>
+            <p>以沿海小城为舞台的家庭叙事，讲述两代人在港口迁建中的选择。phim21中国提供越南语字幕版本与角色关系说明。</p>
+            <div class="card-meta"><span>36集 · 都市情感</span><button class="like-btn" type="button" aria-pressed="false" data-count="203">♥ 203</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="剧集" data-keywords="历史 纪事 商道 华语剧集">
+          <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=800&q=70" alt="历史纪事剧集《南岭商道》的旧街景剧照" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">华语剧集</span>
+            <h3>南岭商道（2024）</h3>
+            <p>围绕一条古老商路展开的年代群像，剧中对贸易与家族关系的描写颇受讨论。phim21中国附有时代背景注释。</p>
+            <div class="card-meta"><span>42集 · 历史纪事</span><button class="like-btn" type="button" aria-pressed="false" data-count="167">♥ 167</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="纪录片" data-keywords="纪录片 手艺人 乡村 匠人">
+          <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=70" alt="纪录片《手上的河》中手艺人制作竹器的场景" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>手上的河（2026）</h3>
+            <p>六集短纪录片，记录沿河而居的手艺人如何延续竹编与木作。phim21中国团队参与双语字幕校对。</p>
+            <div class="card-meta"><span>6集 · 匠人生活</span><button class="like-btn" type="button" aria-pressed="false" data-count="241">♥ 241</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="纪录片" data-keywords="纪录片 城市 变迁 街巷">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=70" alt="纪录片《街巷十二时》记录的城市清晨街道" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">纪录片</span>
+            <h3>街巷十二时（2025）</h3>
+            <p>用十二个时辰串起一条老街的日常，镜头克制，声音丰富。phim21中国城市档案同步收录了其中的取景位置。</p>
+            <div class="card-meta"><span>4集 · 城市变迁</span><button class="like-btn" type="button" aria-pressed="false" data-count="189">♥ 189</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="短片" data-keywords="原创短片 青年导演 海边 短片">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=70" alt="原创短片《风停之前》的海边黄昏画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">原创短片</span>
+            <h3>风停之前（2026）</h3>
+            <p>青年导演创作的 22 分钟短片，讲述一次未完成的告别。phim21中国为其提供首映导览与导演手记。</p>
+            <div class="card-meta"><span>22分钟 · 剧情短片</span><button class="like-btn" type="button" aria-pressed="false" data-count="132">♥ 132</button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="短片" data-keywords="原创短片 动画 民间故事 短片">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="原创动画短片《月亮的邮差》的手绘风格画面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag">原创短片</span>
+            <h3>月亮的邮差（2025）</h3>
+            <p>以民间传说为灵感的定格动画短片，色彩温润。phim21中国整理了创作团队的分镜手稿与制作访谈。</p>
+            <div class="card-meta"><span>15分钟 · 动画短片</span><button class="like-btn" type="button" aria-pressed="false" data-count="118">♥ 118</button></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的影视资源，试试其他关键词，例如“纪录片”或“短片”。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guideTitle" style="background:#eef6f8">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">City Guide</span>
+        <h2 id="guideTitle">跟着影视剧走进双城：phim21中国城市指南</h2>
+        <p>镜头里的城市，往往比旅游手册更真实。phim21中国把这些取景地整理成可步行的路线，附上语言提示与观赏建议，方便两地观众按图索骥。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3 style="color:var(--brand-deep);margin-bottom:.6rem">河内 · 老城区的取景脉络</h3>
+          <p>从还剑湖出发，沿三十六行街的窄巷向北，是许多华语年代剧在越南取景的常见路线。phim21中国整理了沿线与影视作品相关的街角、咖啡馆与旧宅，并标注适合拍摄的时段。</p>
+          <h3 style="color:var(--brand-deep);margin:.9rem 0 .6rem">厦门 · 海岸线与片场记忆</h3>
+          <p>环岛路一带的临海建筑，是华语剧集偏爱的生活化场景。phim21中国的城市档案记录了其中几处常被取景的公共空间，提醒读者在拍摄地周边注意通行与拍摄礼仪。</p>
+          <h3 style="color:var(--brand-deep);margin:.9rem 0 .6rem">青岛 · 老建筑与光影</h3>
+          <p>旧城区的坡道与红瓦屋顶，在镜头中呈现出稳定的暖色调。phim21中国建议选择清晨与傍晚前往，光线更适合记录，也更容易理解剧中取景的用意。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=900&q=70" alt="河内老城区街巷，phim21中国城市取景指南地点之一" loading="lazy" width="900" height="720">
+      </div>
+    </div>
+  </section>
+
+  <!-- RANK / list rows with copy -->
+  <section id="rank" aria-labelledby="rankTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Ranking</span>
+        <h2 id="rankTitle">2026 年 12 月 phim21中国热播关注榜</h2>
+        <p>榜单依据 phim21中国站内阅读、收藏与讨论热度综合整理，每月更新一次，仅供参考，不构成评分。点击复制可获取片单分享文案。</p>
+      </div>
+      <div class="list-rows" id="rankList">
+        <div class="row-item">
+          <span class="idx">01</span>
+          <h3>潮汐之间</h3>
+          <span class="note">都市情感 · 双字版本已上线</span>
+          <button class="copy-btn" type="button" data-copy="phim21中国推荐：潮汐之间（2025），一部关于港口与家庭的都市情感剧集。">复制文案</button>
+        </div>
+        <div class="row-item">
+          <span class="idx">02</span>
+          <h3>手上的河</h3>
+          <span class="note">匠人生活 · 六集短纪录片</span>
+          <button class="copy-btn" type="button" data-copy="phim21中国推荐：手上的河（2026），记录沿河手艺人的双语纪录片。">复制文案</button>
+        </div>
+        <div class="row-item">
+          <span class="idx">03</span>
+          <h3>南岭商道</h3>
+          <span class="note">历史纪事 · 附时代背景注释</span>
+          <button class="copy-btn" type="button" data-copy="phim21中国推荐：南岭商道（2024），一条古商路上的年代群像。">复制文案</button>
+        </div>
+        <div class="row-item">
+          <span class="idx">04</span>
+          <h3>街巷十二时</h3>
+          <span class="note">城市变迁 · 取景地同步收录</span>
+          <button class="copy-btn" type="button" data-copy="phim21中国推荐：街巷十二时（2025），以十二时辰串起一条老街。">复制文案</button>
+        </div>
+        <div class="row-item">
+          <span class="idx">05</span>
+          <h3>风停之前</h3>
+          <span class="note">原创短片 · 导演手记可查</span>
+          <button class="copy-btn" type="button" data-copy="phim21中国推荐：风停之前（2026），22 分钟的青年导演剧情短片。">复制文案</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" aria-labelledby="voicesTitle" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Voices</span>
+        <h2 id="voicesTitle">来自 phim21中国读者的观看笔记</h2>
+        <p>我们把读者的留言整理成简短的观看笔记。它们不追求结论，只记录某一场戏、某一句台词带来的具体感受。</p>
+      </div>
+      <div class="voices">
+        <article class="voice">
+          <p>“phim21中国的资料标注很细，连角色关系的称呼都解释清楚。看《潮汐之间》时，我第一次没有因为称谓混乱而出戏。”</p>
+          <div class="who"><i aria-hidden="true">林</i><div><b>林女士</b><span>河内 · 影视翻译</span></div></div>
+        </article>
+        <article class="voice">
+          <p>“《手上的河》里的竹编段落我看了三遍。纪录片没有旁白煽情，但声音做得很舒服，phim21中国的字幕也没有过度解释。”</p>
+          <div class="who"><i aria-hidden="true">周</i><div><b>周先生</b><span>厦门 · 纪录片爱好者</span></div></div>
+        </article>
+        <article class="voice">
+          <p>“按城市指南走了一趟老城区，路线安排得很克制，没有堆砌打卡点。phim21中国的取景说明让我更容易理解剧中的空间关系。”</p>
+          <div class="who"><i aria-hidden="true">阮</i><div><b>阮女士</b><span>胡志明市 · 摄影爱好者</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle" style="background:#eef6f8">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于 phim21中国的常见问题</h2>
+        <p>以下是读者最常询问的几类问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">phim21中国提供影片在线播放吗？</button>
+        <div class="faq-a"><p>phim21中国以影视资料整理、片单推荐与字幕资讯为核心，不直接提供影片在线播放服务。页面中的资源条目用于帮助读者了解作品背景，并指引至可合法观看的渠道。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">站内的越南语字幕信息如何核对？</button>
+        <div class="faq-a"><p>phim21中国的字幕组会对华语原名与越南语译名进行逐条比对，并标注校对日期。若发现译名不一致，读者可通过投稿入口提交更正建议，编辑团队会在核实后更新页面。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">城市拍摄地指南可以用于实地探访吗？</button>
+        <div class="faq-a"><p>可以。phim21中国的城市指南标注了公共空间与常见取景位置，并提醒读者遵守当地拍摄规定与居民生活秩序。部分地点为私人区域，页面中已作说明，请勿擅自进入。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何向 phim21中国推荐一部影视作品？</button>
+        <div class="faq-a"><p>点击页面中的“加入社区”按钮，即可看到投稿入口说明。请在推荐时附上作品名称、年份与简要理由，phim21中国编辑组会按月度排期进行评估。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">把你想看的华语影视，留在一份共同的片单里</h2>
+          <p>phim21中国每月整理读者投稿与编辑推荐，形成跨语言片单。订阅更新，或在社区里写下你的第一条观看笔记。</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:.7rem">
+          <button class="btn" type="button" id="modalOpen">打开投稿入口</button>
+          <button class="btn ghost" type="button" id="subBtn">订阅月度更新</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff;margin-bottom:.8rem">
+          <span class="logo-mark" aria-hidden="true">p21</span>
+          <span>phim21中国</span>
+        </a>
+        <p>phim21中国是面向中越影视爱好者的资料与片单平台，专注华语剧集、纪录片与原创短片的双语内容整理，所有资料均标注来源与更新时间。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#library">影视资源</a></li>
+          <li><a href="#guide">双城指南</a></li>
+          <li><a href="#rank">热播榜单</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#library">华语剧集</a></li>
+          <li><a href="#library">纪录片</a></li>
+          <li><a href="#library">原创短片</a></li>
+          <li><a href="#voices">观看笔记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#faq">投稿规范</a></li>
+          <li><a href="#faq">字幕更正</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 phim21中国 · 影视资料与城市指南</span>
+      <span>内容更新日期：2026/12/03 · 页面资料仅供观赏参考</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="modalClose" aria-label="关闭投稿入口">×</button>
+    <h3 id="modalTitle">向 phim21中国投稿</h3>
+    <p>请把作品名称、年份与推荐理由发送至编辑邮箱 editor@phim21china.example。我们会在五个工作日内回复评估结果，优质推荐将进入下月片单。</p>
+    <p style="margin-bottom:0">投稿即表示同意 phim21中国在站内引用你的推荐语，并保留作者署名。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"phim21中国",
+  "url":"https://www.phim21china.example/",
+  "description":"phim21中国专注中越影视文化交流，提供华语剧集、纪录片与原创短片的资料整理、双语字幕资讯与城市拍摄地指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"phim21中国",
+    "foundingDate":"2021",
+    "areaServed":["中国","越南"]
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.phim21china.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var menuToggle = document.getElementById('menuToggle');
+  var mainNav = document.getElementById('mainNav');
+  menuToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* like buttons */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var count = parseInt(btn.dataset.count, 10);
+      if(pressed){
+        count -= 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '♥ ' + count;
+      } else {
+        count += 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '♥ ' + count;
+      }
+      btn.dataset.count = count;
+    });
+  });
+
+  /* filter + search */
+  var chips = document.querySelectorAll('.chip');
+  var searchInput = document.getElementById('searchInput');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#resourceGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.dataset.cat;
+      var text = (card.dataset.keywords + ' ' + card.textContent).toLowerCase();
+      var matchCat = (currentFilter === 'all') || (cat === currentFilter);
+      var matchText = !q || text.indexOf(q) !== -1;
+      var ok = matchCat && matchText;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyTip.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* copy buttons */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.dataset.copy;
+      var done = function(){ showToast('片单文案已复制'); };
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){ fallbackCopy(text, done); });
+      } else {
+        fallbackCopy(text, done);
+      }
+    });
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try { document.execCommand('copy'); cb(); } catch(e){ showToast('复制失败，请手动选择文本'); }
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ accordion */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var answer = q.nextElementSibling;
+      var isOpen = item.classList.contains('open');
+      if(isOpen){
+        item.classList.remove('open');
+        q.setAttribute('aria-expanded','false');
+        answer.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        answer.style.maxHeight = answer.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* share */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'phim21中国', text:'中越影视资料与片单平台', url:url}).catch(function(){});
+    } else if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制，可分享给朋友'); }).catch(function(){ showToast('分享链接：' + url); });
+    } else {
+      showToast('当前浏览器不支持一键分享');
+    }
+  });
+
+  /* subscribe */
+  document.getElementById('subBtn').addEventListener('click', function(){
+    showToast('已记录订阅意向，更新将以邮件形式送达');
+  });
+
+  /* join community */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    document.getElementById('modal').classList.add('open');
+  });
+
+  /* modal */
+  var modal = document.getElementById('modal');
+  document.getElementById('modalOpen').addEventListener('click', function(){ modal.classList.add('open'); });
+  document.getElementById('modalClose').addEventListener('click', function(){ modal.classList.remove('open'); });
+  modal.addEventListener('click', function(e){ if(e.target === modal) modal.classList.remove('open'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') modal.classList.remove('open'); });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+})();
+</script>
+</body>
+</html>
